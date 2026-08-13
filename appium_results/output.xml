@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.6 on win32)" generated="2026-08-14T00:43:50.195105" rpa="false" schemaversion="5">
+<suite id="s1" name="Appium Settings" source="C:\Users\rntho\OneDrive\Desktop\Robot_ADB_Exploration\appium_tests\appium_settings.robot">
+<kw name="Open Android Settings App" type="SETUP">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>appium:automationName=${AUTOMATION_NAME}</arg>
+<arg>appium:deviceName=${DEVICE_NAME}</arg>
+<arg>appium:udid=${UDID}</arg>
+<arg>appium:noReset=true</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-08-14T00:43:51.447947" elapsed="13.573530"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:07.024630" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:05.022373" elapsed="2.002690"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:44:07.025620" elapsed="0.963121"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:10.994016" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:07.989446" elapsed="3.004870"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:43:51.445625" elapsed="19.549030"/>
+</kw>
+<test id="s1-t1" name="TC01 Verify Settings App Opens" line="51">
+<kw name="Reset To Settings Home" type="SETUP">
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:10.999610" elapsed="3.023014"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:15.025241" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:14.023152" elapsed="1.003255"/>
+</kw>
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:15.027148" elapsed="1.439903"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:18.468294" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:16.467434" elapsed="2.001078"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:44:18.468831" elapsed="0.515911"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:20.986381" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:18.985179" elapsed="2.001449"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:24.071045" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:44:20.987092" elapsed="3.084153"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:10.997577" elapsed="13.073912"/>
+</kw>
+<kw name="Page Should Contain Text" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:24.665289" level="INFO">Current page contains text 'Settings'.</msg>
+<arg>Settings</arg>
+<doc>Verifies that the current page contains ``text``.</doc>
+<status status="PASS" start="2026-08-14T00:44:24.072385" elapsed="0.593047"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:26.667474" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:24.666149" elapsed="2.002003"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:10.995058" elapsed="15.674979"/>
+</test>
+<test id="s1-t2" name="TC02 Inspect Settings Page Source" line="56">
+<kw name="Reset To Settings Home" type="SETUP">
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:26.673812" elapsed="1.862821"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:29.538215" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:28.536991" elapsed="1.001460"/>
+</kw>
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:29.538813" elapsed="0.251836"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:31.792632" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:29.790987" elapsed="2.001852"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:44:31.793136" elapsed="0.514170"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:34.309650" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:32.307747" elapsed="2.002401"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:37.776815" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:44:34.310773" elapsed="3.466632"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:26.673209" elapsed="11.104655"/>
+</kw>
+<kw name="Get Source" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:38.692629" level="INFO">${source} = &lt;?xml version='1.0' encoding='UTF-8' standalone='yes' ?&gt;
+&lt;hierarchy index="0" class="hierarchy" rotation="0" width="1080" height="2400"&gt;
+  &lt;android.widget.FrameLayout index="0" package="com.android....</msg>
+<var>${source}</var>
+<doc>Returns the entire source of the current page.</doc>
+<status status="PASS" start="2026-08-14T00:44:37.779019" elapsed="0.913739"/>
+</kw>
+<kw name="Create File" owner="OperatingSystem">
+<msg time="2026-08-14T00:44:38.697038" level="INFO" html="true">Created file '&lt;a href="file://C:\Users\rntho\OneDrive\Desktop\Robot_ADB_Exploration\settings_source.xml"&gt;C:\Users\rntho\OneDrive\Desktop\Robot_ADB_Exploration\settings_source.xml&lt;/a&gt;'.</msg>
+<arg>settings_source.xml</arg>
+<arg>${source}</arg>
+<doc>Creates a file with the given content and encoding.</doc>
+<status status="PASS" start="2026-08-14T00:44:38.693488" elapsed="0.003842"/>
+</kw>
+<kw name="File Should Exist" owner="OperatingSystem">
+<msg time="2026-08-14T00:44:38.700179" level="INFO" html="true">File '&lt;a href="file://C:\Users\rntho\OneDrive\Desktop\Robot_ADB_Exploration\settings_source.xml"&gt;C:\Users\rntho\OneDrive\Desktop\Robot_ADB_Exploration\settings_source.xml&lt;/a&gt;' exists.</msg>
+<arg>settings_source.xml</arg>
+<doc>Fails unless the given ``path`` points to an existing file.</doc>
+<status status="PASS" start="2026-08-14T00:44:38.698657" elapsed="0.002005"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:40.703491" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:38.701894" elapsed="2.001927"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:26.671953" elapsed="14.032908"/>
+</test>
+<test id="s1-t3" name="TC03 Verify Search Bar Using Resource ID" line="63">
+<kw name="Reset To Settings Home" type="SETUP">
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:40.710053" elapsed="0.161931"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:41.873732" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:40.872514" elapsed="1.001461"/>
+</kw>
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:41.874315" elapsed="1.099428"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:44.975339" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:42.974124" elapsed="2.001563"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:44:44.976132" elapsed="0.431124"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:47.408998" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:45.407710" elapsed="2.001511"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:51.119038" level="INFO">criteria is com.android.settings:id/search_action_bar
+criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:44:47.409543" elapsed="3.710152"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:40.709090" elapsed="10.411092"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:51.496988" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:44:51.122287" elapsed="0.374854"/>
+</kw>
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-08-14T00:44:52.340917" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>visible</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-08-14T00:44:51.497777" elapsed="0.843658"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:54.345595" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:52.344026" elapsed="2.001746"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:40.706852" elapsed="13.639502"/>
+</test>
+<test id="s1-t4" name="TC04 Verify Network And Internet Using XPath" line="69">
+<kw name="Reset To Settings Home" type="SETUP">
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:54.350599" elapsed="0.211838"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:55.564467" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:54.562809" elapsed="1.002166"/>
+</kw>
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:44:55.565482" elapsed="1.345506"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:44:58.913017" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:56.911362" elapsed="2.002345"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:44:58.914560" elapsed="0.636462"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:01.553487" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:44:59.551766" elapsed="2.002123"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:04.827899" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:45:01.554261" elapsed="3.273844"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:54.349421" elapsed="10.478909"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:08.882543" level="INFO">xpath criteria: //android.widget.TextView[@text='Network &amp; internet']</msg>
+<arg>${NETWORK_TEXT}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:45:04.828960" elapsed="4.053905"/>
+</kw>
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:09.581041" level="INFO">xpath criteria: //android.widget.TextView[@text='Network &amp; internet']</msg>
+<arg>${NETWORK_TEXT}</arg>
+<arg>visible</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-08-14T00:45:08.884402" elapsed="0.696849"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:11.583357" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:09.581942" elapsed="2.001728"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:44:54.347793" elapsed="17.236605"/>
+</test>
+<test id="s1-t5" name="TC05 Click Network And Internet Using XPath" line="75">
+<kw name="Reset To Settings Home" type="SETUP">
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:45:11.589318" elapsed="2.051899"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:14.642744" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:13.641611" elapsed="1.001430"/>
+</kw>
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:45:14.643477" elapsed="0.155864"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:16.801468" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:14.799749" elapsed="2.002048"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:45:16.802234" elapsed="0.861147"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:19.665262" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:17.664025" elapsed="2.001476"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:22.960127" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:45:19.665821" elapsed="3.294505"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:45:11.588454" elapsed="11.372089"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:22.964362" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text='Network &amp; internet']'.</msg>
+<msg time="2026-08-14T00:45:24.060940" level="INFO">xpath criteria: //android.widget.TextView[@text='Network &amp; internet']</msg>
+<arg>${NETWORK_TEXT}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-14T00:45:22.961223" elapsed="1.099890"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:27.062781" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:24.061682" elapsed="3.001632"/>
+</kw>
+<kw name="Get Source" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:29.334431" level="INFO">${source} = &lt;?xml version='1.0' encoding='UTF-8' standalone='yes' ?&gt;
+&lt;hierarchy index="0" class="hierarchy" rotation="0" width="1080" height="2400"&gt;
+  &lt;android.widget.FrameLayout index="0" package="com.android....</msg>
+<var>${source}</var>
+<doc>Returns the entire source of the current page.</doc>
+<status status="PASS" start="2026-08-14T00:45:27.064128" elapsed="2.270537"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${source}</arg>
+<arg>Internet</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-08-14T00:45:29.335891" elapsed="0.006176"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:31.344160" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:29.342856" elapsed="2.001610"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:45:11.586433" elapsed="19.758746"/>
+</test>
+<test id="s1-t6" name="TC06 Click Search Bar Using Resource ID" line="85">
+<kw name="Reset To Settings Home" type="SETUP">
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:45:31.352649" elapsed="1.506951"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:33.861249" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:32.859934" elapsed="1.001643"/>
+</kw>
+<kw name="Press Keycode" owner="AppiumLibrary">
+<arg>4</arg>
+<doc>Sends a press of ``keycode`` to the device.</doc>
+<status status="PASS" start="2026-08-14T00:45:33.861914" elapsed="0.613172"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:36.476992" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:34.475785" elapsed="2.001428"/>
+</kw>
+<kw name="Activate Application" owner="AppiumLibrary">
+<arg>${APP_PACKAGE}</arg>
+<doc>Activates the application if it is not running or is running in the background.</doc>
+<status status="PASS" start="2026-08-14T00:45:36.477512" elapsed="0.782124"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:39.261209" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:37.260099" elapsed="2.001383"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:42.376124" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:45:39.262346" elapsed="3.114063"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:45:31.351312" elapsed="11.025314"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:42.831333" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-08-14T00:45:42.378227" elapsed="0.453457"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-08-14T00:45:42.835189" level="INFO">Clicking element 'id=com.android.settings:id/search_action_bar'.</msg>
+<msg time="2026-08-14T00:45:43.926039" level="INFO">criteria is com.android.settings:id/search_action_bar</msg>
+<arg>${SEARCH_BAR}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-08-14T00:45:42.832403" elapsed="1.093819"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-08-14T00:45:46.929555" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-08-14T00:45:43.926837" elapsed="3.003165"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:45:31.348928" elapsed="15.582892"/>
+</test>
+<kw name="Close Application" owner="AppiumLibrary" type="TEARDOWN">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2026-08-14T00:45:46.935310" elapsed="4.031899"/>
+</kw>
+<status status="PASS" start="2026-08-14T00:43:50.197876" elapsed="120.769481"/>
+</suite>
+<statistics>
+<total>
+<stat pass="6" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Appium Settings" id="s1" pass="6" fail="0" skip="0">Appium Settings</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
